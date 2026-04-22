@@ -1,0 +1,26 @@
+ticket_id,customer_name,email,message,created_at
+1001,Alice Johnson,alice.j@example.com,My order #12345 has been delayed for 3 days. Where is it?,2026-04-18 11:27:55
+1002,Ivan Petrenko,ivan.p@test.com,"I want a refund for my last order, the quality is very poor.",2026-04-17 11:27:55
+1003,Maria Sidorova,mariya@mail.com,The product arrived damaged. What are the next steps?,2026-04-17 11:27:55
+1004,John Doe,j.doe@gmail.com,"I cannot pay with my Visa card, an error occurs at checkout.",2026-04-19 11:27:55
+1005,Sergey Bondar,serg@net.com,I need to change my shipping address for order #9988.,2026-04-19 11:27:55
+1006,Anna Smith,anna.s@domain.com,Do you have this dress available in blue?,2026-04-18 11:27:55
+1007,Dmitry Kravchenko,dk@work.com,I received the wrong shoe size. I ordered 42 but got 40.,2026-04-20 11:27:55
+1008,Linda Brown,linda.b@gmail.com,My discount coupon code is not working.,2026-04-20 11:27:55
+1009,Alex Miller,alex@mail.com,Where can I find the invoice for my latest purchase?,2026-04-19 11:27:55
+1010,Kate White,kate.w@test.org,I need to cancel my subscription immediately.,2026-04-21 11:27:55
+1011,Victor Vance,v.v@provider.net,Are you open for delivery during the weekends?,2026-04-19 11:27:55
+1012,Tom Wilson,tom.w@gmail.com,My package was marked as delivered but I haven't received it.,2026-04-17 11:27:55
+1013,Svetlana Dev,sveta.dev@gmail.com,I was charged twice for one order. Please refund the extra payment.,2026-04-21 11:27:55
+1014,Mark Spencer,mark.s@gmail.com,The mobile app crashes whenever I try to add items to the cart.,2026-04-18 11:27:55
+1015,Julia Roberts,julia.p@fm.com,How can I track my international shipment?,2026-04-18 11:27:55
+1016,Robert Davis,rob.d@us.com,Please change my account email to rob_new@us.com.,2026-04-17 11:27:55
+1017,Andrew Scott,andriy.v@mail.com,The product does not match the photos on your website.,2026-04-22 11:27:55
+1018,Sarah Connor,sarah.m@gmail.com,Do you offer any special discounts for students?,2026-04-22 11:27:55
+1019,Paul Knight,pavel.k@corp.com,The courier did not call me before arriving at my location.,2026-04-21 11:27:55
+1020,Emily Blunt,em.e@uk.com,The tracking status is stuck on 'Processing' for a week.,2026-04-17 11:27:55
+1021,Nick Z,nick.z@gmail.com,I forgot my password and cannot access my personal cabinet.,2026-04-22 11:27:55
+1022,Jessica Alba,jess@mail.com,Can I return an item if it's been 15 days since purchase?,2026-04-20 11:27:55
+1023,Artem Volkov,artem@net.com,When will the X5 model be back in stock?,2026-04-20 11:27:55
+1024,Sophia Loren,sophia.l@gmail.com,I would like to apply for a job in your marketing team.,2026-04-19 11:27:55
+1025,Oksana Koval,ksana@mail.com,"There is a typo in my name on the delivery label, please fix it.",2026-04-18 11:27:55
