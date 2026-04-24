@@ -1,7 +1,7 @@
 # 🛠️ AI Customer Support Assistant
 
 ## 📝 Project Summary
-This is a lightweight, AI-powered customer support solution designed for an e-commerce environment. The system automates the processing of customer tickets by categorizing issues, assigning priority levels, analyzing customer sentiment, and generating professional responses using the **Google Gemini 1.5 Flash** model. All processed data is stored in a local SQLite database for easy retrieval and analytics.
+This is a lightweight, AI-powered customer support solution designed for an e-commerce environment. The system automates the processing of customer tickets by categorizing issues, assigning priority levels, analyzing customer sentiment, and generating professional responses using the **Google Gemini 3 Flash Preview** model. All processed data is stored in a local SQLite database for easy retrieval and analytics.
 
 ---
 
